@@ -132,18 +132,18 @@
     "zaman": "2026-12-02 08:35",
     "karar": "AL"
   },
-  "PRDGS.IS": {
-    "giris_fiyat": 3.9000000953674316,
-    "stop_loss": 3.5574,
-    "hedef": 4.5852,
-    "zaman": "2026-12-02 08:35",
-    "karar": "GÜÇLÜ AL"
-  },
   "SMART.IS": {
     "giris_fiyat": 20.479999542236328,
     "stop_loss": 19.0639,
     "hedef": 23.3121,
     "zaman": "2026-12-02 08:35",
     "karar": "GÜÇLÜ AL"
+  },
+  "KFEIN.IS": {
+    "giris_fiyat": 4.929999828338623,
+    "stop_loss": 4.6201,
+    "hedef": 5.5498,
+    "zaman": "2026-12-02 10:11",
+    "karar": "AL"
   }
 }
