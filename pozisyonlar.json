@@ -96,5 +96,19 @@
     "hedef": 2.457,
     "zaman": "2026-12-02 04:06",
     "karar": "GÜÇLÜ AL"
+  },
+  "RUZYE.IS": {
+    "giris_fiyat": 3.930000066757202,
+    "stop_loss": 3.5211,
+    "hedef": 4.7478,
+    "zaman": "2026-12-02 06:36",
+    "karar": "GÜÇLÜ AL"
+  },
+  "SANFM.IS": {
+    "giris_fiyat": 5.400000095367432,
+    "stop_loss": 5.0209,
+    "hedef": 6.1583,
+    "zaman": "2026-12-02 06:36",
+    "karar": "AL"
   }
 }
