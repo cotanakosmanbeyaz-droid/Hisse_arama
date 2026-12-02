@@ -41,13 +41,6 @@
     "zaman": "2026-11-27 23:15",
     "karar": "AL"
   },
-  "SMART.IS": {
-    "giris_fiyat": 16.940000534057617,
-    "stop_loss": 15.6508,
-    "hedef": 19.5184,
-    "zaman": "2026-11-30 20:01",
-    "karar": "AL"
-  },
   "NTGAZ.IS": {
     "giris_fiyat": 8.369999885559082,
     "stop_loss": 8.0888,
@@ -109,6 +102,13 @@
     "stop_loss": 5.0209,
     "hedef": 6.1583,
     "zaman": "2026-12-02 06:36",
+    "karar": "AL"
+  },
+  "PKENT.IS": {
+    "giris_fiyat": 124.9000015258789,
+    "stop_loss": 115.8498,
+    "hedef": 143.0004,
+    "zaman": "2026-12-02 07:23",
     "karar": "AL"
   }
 }
