@@ -97,13 +97,6 @@
     "zaman": "2026-12-02 08:35",
     "karar": "AL"
   },
-  "MOPAS.IS": {
-    "giris_fiyat": 15.630000114440918,
-    "stop_loss": 14.5091,
-    "hedef": 17.8719,
-    "zaman": "2026-12-02 08:35",
-    "karar": "AL"
-  },
   "SMART.IS": {
     "giris_fiyat": 20.479999542236328,
     "stop_loss": 19.0639,
@@ -139,39 +132,25 @@
     "zaman": "2026-12-02 11:35",
     "karar": "GÜÇLÜ AL"
   },
-  "ACSEL.IS": {
-    "giris_fiyat": 83.0,
-    "stop_loss": 77.8453,
-    "hedef": 93.3094,
-    "zaman": "2026-12-02 12:17",
+  "ALARK.IS": {
+    "giris_fiyat": 109.30000305175781,
+    "stop_loss": 105.0349,
+    "hedef": 117.8303,
+    "zaman": "2026-12-02 12:56",
+    "karar": "GÜÇLÜ AL"
+  },
+  "EGPRO.IS": {
+    "giris_fiyat": 32.41999816894531,
+    "stop_loss": 31.0577,
+    "hedef": 35.1447,
+    "zaman": "2026-12-02 12:56",
     "karar": "AL"
   },
-  "KRPLS.IS": {
-    "giris_fiyat": 11.210000038146973,
-    "stop_loss": 10.3429,
-    "hedef": 12.9443,
-    "zaman": "2026-12-02 12:17",
-    "karar": "GÜÇLÜ AL"
-  },
-  "PKENT.IS": {
-    "giris_fiyat": 126.4000015258789,
-    "stop_loss": 116.8564,
-    "hedef": 145.4871,
-    "zaman": "2026-12-02 12:17",
-    "karar": "GÜÇLÜ AL"
-  },
-  "QUICK.IS": {
-    "giris_fiyat": 49.7400016784668,
-    "stop_loss": 46.2819,
-    "hedef": 56.6561,
-    "zaman": "2026-12-02 12:17",
-    "karar": "GÜÇLÜ AL"
-  },
-  "RNPOL.IS": {
-    "giris_fiyat": 2.2300000190734863,
-    "stop_loss": 2.0694,
-    "hedef": 2.5512,
-    "zaman": "2026-12-02 12:17",
+  "VERTU.IS": {
+    "giris_fiyat": 25.84000015258789,
+    "stop_loss": 24.5171,
+    "hedef": 28.4857,
+    "zaman": "2026-12-02 12:56",
     "karar": "GÜÇLÜ AL"
   }
 }
