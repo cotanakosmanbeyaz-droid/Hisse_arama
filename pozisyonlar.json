@@ -125,18 +125,18 @@
     "zaman": "2026-12-03 15:38",
     "karar": "AL"
   },
-  "BIENY.IS": {
-    "giris_fiyat": 14.65999984741211,
-    "stop_loss": 13.5435,
-    "hedef": 16.893,
-    "zaman": "2026-12-03 16:19",
+  "GZNMI.IS": {
+    "giris_fiyat": 24.139999389648438,
+    "stop_loss": 22.1773,
+    "hedef": 28.0654,
+    "zaman": "2026-12-03 17:03",
     "karar": "GÜÇLÜ AL"
   },
-  "SMART.IS": {
-    "giris_fiyat": 18.469999313354492,
-    "stop_loss": 16.9623,
-    "hedef": 21.4855,
-    "zaman": "2026-12-03 16:19",
+  "RNPOL.IS": {
+    "giris_fiyat": 2.319999933242798,
+    "stop_loss": 2.1571,
+    "hedef": 2.6457,
+    "zaman": "2026-12-03 17:03",
     "karar": "GÜÇLÜ AL"
   }
 }
