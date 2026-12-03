@@ -97,20 +97,6 @@
     "zaman": "2026-12-02 08:35",
     "karar": "AL"
   },
-  "SMART.IS": {
-    "giris_fiyat": 20.479999542236328,
-    "stop_loss": 19.0639,
-    "hedef": 23.3121,
-    "zaman": "2026-12-02 08:35",
-    "karar": "GÜÇLÜ AL"
-  },
-  "KFEIN.IS": {
-    "giris_fiyat": 4.929999828338623,
-    "stop_loss": 4.6201,
-    "hedef": 5.5498,
-    "zaman": "2026-12-02 10:11",
-    "karar": "AL"
-  },
   "BRKO.IS": {
     "giris_fiyat": 7.0,
     "stop_loss": 6.6369,
@@ -151,6 +137,76 @@
     "stop_loss": 24.5171,
     "hedef": 28.4857,
     "zaman": "2026-12-02 12:56",
+    "karar": "GÜÇLÜ AL"
+  },
+  "ARENA.IS": {
+    "giris_fiyat": 11.130000114440918,
+    "stop_loss": 10.2932,
+    "hedef": 12.8036,
+    "zaman": "2026-12-03 08:47",
+    "karar": "AL"
+  },
+  "ARFYE.IS": {
+    "giris_fiyat": 12.329999923706055,
+    "stop_loss": 11.5023,
+    "hedef": 13.9855,
+    "zaman": "2026-12-03 08:47",
+    "karar": "GÜÇLÜ AL"
+  },
+  "ASUZU.IS": {
+    "giris_fiyat": 40.29999923706055,
+    "stop_loss": 37.352,
+    "hedef": 46.1959,
+    "zaman": "2026-12-03 08:47",
+    "karar": "GÜÇLÜ AL"
+  },
+  "DZGYO.IS": {
+    "giris_fiyat": 7.079999923706055,
+    "stop_loss": 6.8163,
+    "hedef": 7.6074,
+    "zaman": "2026-12-03 08:47",
+    "karar": "GÜÇLÜ AL"
+  },
+  "EPLAS.IS": {
+    "giris_fiyat": 5.409999847412109,
+    "stop_loss": 5.003,
+    "hedef": 6.2241,
+    "zaman": "2026-12-03 08:47",
+    "karar": "AL"
+  },
+  "HDFGS.IS": {
+    "giris_fiyat": 1.309999942779541,
+    "stop_loss": 1.1926,
+    "hedef": 1.5448,
+    "zaman": "2026-12-03 08:47",
+    "karar": "GÜÇLÜ AL"
+  },
+  "HKTM.IS": {
+    "giris_fiyat": 12.449999809265137,
+    "stop_loss": 11.6196,
+    "hedef": 14.1107,
+    "zaman": "2026-12-03 08:47",
+    "karar": "GÜÇLÜ AL"
+  },
+  "PKENT.IS": {
+    "giris_fiyat": 119.30000305175781,
+    "stop_loss": 108.7753,
+    "hedef": 140.3495,
+    "zaman": "2026-12-03 08:47",
+    "karar": "GÜÇLÜ AL"
+  },
+  "QUAGR.IS": {
+    "giris_fiyat": 1.8200000524520874,
+    "stop_loss": 1.6806,
+    "hedef": 2.0988,
+    "zaman": "2026-12-03 08:47",
+    "karar": "AL"
+  },
+  "TKNSA.IS": {
+    "giris_fiyat": 11.979999542236328,
+    "stop_loss": 11.1987,
+    "hedef": 13.5426,
+    "zaman": "2026-12-03 08:47",
     "karar": "GÜÇLÜ AL"
   }
 }
