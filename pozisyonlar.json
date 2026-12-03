@@ -6,13 +6,6 @@
     "zaman": "2026-11-26 17:36",
     "karar": "GÜÇLÜ AL"
   },
-  "TSGYO.IS": {
-    "giris_fiyat": 4.190000057220459,
-    "stop_loss": 3.9376,
-    "hedef": 4.6948,
-    "zaman": "2026-11-26 17:36",
-    "karar": "AL"
-  },
   "KCAER.IS": {
     "giris_fiyat": 10.319999694824219,
     "stop_loss": 9.7541,
@@ -24,13 +17,6 @@
     "giris_fiyat": 3.75,
     "stop_loss": 3.4564,
     "hedef": 4.3371,
-    "zaman": "2026-11-27 23:15",
-    "karar": "AL"
-  },
-  "MAALT.IS": {
-    "giris_fiyat": 736.5,
-    "stop_loss": 700.0536,
-    "hedef": 809.3927,
     "zaman": "2026-11-27 23:15",
     "karar": "AL"
   },
@@ -138,13 +124,6 @@
     "hedef": 28.4857,
     "zaman": "2026-12-02 12:56",
     "karar": "GÜÇLÜ AL"
-  },
-  "ARENA.IS": {
-    "giris_fiyat": 11.130000114440918,
-    "stop_loss": 10.2932,
-    "hedef": 12.8036,
-    "zaman": "2026-12-03 08:47",
-    "karar": "AL"
   },
   "ARFYE.IS": {
     "giris_fiyat": 12.329999923706055,
