@@ -27,13 +27,6 @@
     "zaman": "2026-12-02 06:36",
     "karar": "GÜÇLÜ AL"
   },
-  "BRISA.IS": {
-    "giris_fiyat": 74.0,
-    "stop_loss": 70.8642,
-    "hedef": 80.2717,
-    "zaman": "2026-12-02 08:35",
-    "karar": "AL"
-  },
   "ENERY.IS": {
     "giris_fiyat": 14.859999656677246,
     "stop_loss": 14.403,
@@ -139,18 +132,18 @@
     "zaman": "2026-12-03 13:11",
     "karar": "AL"
   },
-  "KRPLS.IS": {
-    "giris_fiyat": 11.3100004196167,
-    "stop_loss": 10.4795,
-    "hedef": 12.9711,
-    "zaman": "2026-12-03 13:11",
-    "karar": "AL"
-  },
   "SMART.IS": {
     "giris_fiyat": 19.690000534057617,
     "stop_loss": 18.1878,
     "hedef": 22.6944,
     "zaman": "2026-12-03 13:11",
     "karar": "GÜÇLÜ AL"
+  },
+  "KNFRT.IS": {
+    "giris_fiyat": 8.390000343322754,
+    "stop_loss": 7.8358,
+    "hedef": 9.4984,
+    "zaman": "2026-12-03 14:32",
+    "karar": "AL"
   }
 }
