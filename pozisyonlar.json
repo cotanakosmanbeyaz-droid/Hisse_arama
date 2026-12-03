@@ -6,13 +6,6 @@
     "zaman": "2026-11-26 17:36",
     "karar": "GÜÇLÜ AL"
   },
-  "KCAER.IS": {
-    "giris_fiyat": 10.319999694824219,
-    "stop_loss": 9.7541,
-    "hedef": 11.4518,
-    "zaman": "2026-11-26 23:32",
-    "karar": "GÜÇLÜ AL"
-  },
   "HUNER.IS": {
     "giris_fiyat": 3.75,
     "stop_loss": 3.4564,
@@ -111,25 +104,11 @@
     "zaman": "2026-12-02 12:56",
     "karar": "GÜÇLÜ AL"
   },
-  "EGPRO.IS": {
-    "giris_fiyat": 32.41999816894531,
-    "stop_loss": 31.0577,
-    "hedef": 35.1447,
-    "zaman": "2026-12-02 12:56",
-    "karar": "AL"
-  },
   "VERTU.IS": {
     "giris_fiyat": 25.84000015258789,
     "stop_loss": 24.5171,
     "hedef": 28.4857,
     "zaman": "2026-12-02 12:56",
-    "karar": "GÜÇLÜ AL"
-  },
-  "ARFYE.IS": {
-    "giris_fiyat": 12.329999923706055,
-    "stop_loss": 11.5023,
-    "hedef": 13.9855,
-    "zaman": "2026-12-03 08:47",
     "karar": "GÜÇLÜ AL"
   },
   "ASUZU.IS": {
@@ -186,6 +165,27 @@
     "stop_loss": 11.1987,
     "hedef": 13.5426,
     "zaman": "2026-12-03 08:47",
+    "karar": "GÜÇLÜ AL"
+  },
+  "ASTOR.IS": {
+    "giris_fiyat": 166.5,
+    "stop_loss": 155.6374,
+    "hedef": 188.2253,
+    "zaman": "2026-12-03 11:01",
+    "karar": "GÜÇLÜ AL"
+  },
+  "BIENY.IS": {
+    "giris_fiyat": 15.239999771118164,
+    "stop_loss": 14.1996,
+    "hedef": 17.3208,
+    "zaman": "2026-12-03 11:01",
+    "karar": "AL"
+  },
+  "SMART.IS": {
+    "giris_fiyat": 19.389999389648438,
+    "stop_loss": 17.9421,
+    "hedef": 22.2858,
+    "zaman": "2026-12-03 11:01",
     "karar": "GÜÇLÜ AL"
   }
 }
