@@ -1,18 +1,4 @@
 {
-  "HUNER.IS": {
-    "giris_fiyat": 3.75,
-    "stop_loss": 3.4564,
-    "hedef": 4.3371,
-    "zaman": "2026-11-27 23:15",
-    "karar": "AL"
-  },
-  "CCOLA.IS": {
-    "giris_fiyat": 80.25,
-    "stop_loss": 77.1468,
-    "hedef": 86.4565,
-    "zaman": "2026-12-02 04:06",
-    "karar": "GÜÇLÜ AL"
-  },
   "CGCAM.IS": {
     "giris_fiyat": 22.579999923706055,
     "stop_loss": 20.4649,
@@ -34,13 +20,6 @@
     "zaman": "2026-12-02 08:35",
     "karar": "AL"
   },
-  "VERTU.IS": {
-    "giris_fiyat": 25.84000015258789,
-    "stop_loss": 24.5171,
-    "hedef": 28.4857,
-    "zaman": "2026-12-02 12:56",
-    "karar": "GÜÇLÜ AL"
-  },
   "ASUZU.IS": {
     "giris_fiyat": 40.29999923706055,
     "stop_loss": 37.352,
@@ -55,47 +34,12 @@
     "zaman": "2026-12-03 08:47",
     "karar": "GÜÇLÜ AL"
   },
-  "EPLAS.IS": {
-    "giris_fiyat": 5.409999847412109,
-    "stop_loss": 5.003,
-    "hedef": 6.2241,
-    "zaman": "2026-12-03 08:47",
-    "karar": "AL"
-  },
   "HKTM.IS": {
     "giris_fiyat": 12.449999809265137,
     "stop_loss": 11.6196,
     "hedef": 14.1107,
     "zaman": "2026-12-03 08:47",
     "karar": "GÜÇLÜ AL"
-  },
-  "PKENT.IS": {
-    "giris_fiyat": 119.30000305175781,
-    "stop_loss": 108.7753,
-    "hedef": 140.3495,
-    "zaman": "2026-12-03 08:47",
-    "karar": "GÜÇLÜ AL"
-  },
-  "QUAGR.IS": {
-    "giris_fiyat": 1.8200000524520874,
-    "stop_loss": 1.6806,
-    "hedef": 2.0988,
-    "zaman": "2026-12-03 08:47",
-    "karar": "AL"
-  },
-  "AKHAN.IS": {
-    "giris_fiyat": 27.18000030517578,
-    "stop_loss": 24.889,
-    "hedef": 31.7621,
-    "zaman": "2026-12-03 13:11",
-    "karar": "AL"
-  },
-  "ARSAN.IS": {
-    "giris_fiyat": 3.109999895095825,
-    "stop_loss": 2.9467,
-    "hedef": 3.4366,
-    "zaman": "2026-12-03 13:11",
-    "karar": "AL"
   },
   "ASTOR.IS": {
     "giris_fiyat": 163.89999389648438,
@@ -118,25 +62,53 @@
     "zaman": "2026-12-03 14:32",
     "karar": "AL"
   },
-  "HUBVC.IS": {
-    "giris_fiyat": 2.1700000762939453,
-    "stop_loss": 2.0235,
-    "hedef": 2.4629,
-    "zaman": "2026-12-03 15:38",
+  "AKENR.IS": {
+    "giris_fiyat": 7.340000152587891,
+    "stop_loss": 6.7617,
+    "hedef": 8.4966,
+    "zaman": "2026-12-04 15:44",
+    "karar": "GÜÇLÜ AL"
+  },
+  "AKFIS.IS": {
+    "giris_fiyat": 17.149999618530273,
+    "stop_loss": 16.2851,
+    "hedef": 18.8799,
+    "zaman": "2026-12-04 15:44",
+    "karar": "GÜÇLÜ AL"
+  },
+  "DUNYH.IS": {
+    "giris_fiyat": 15.319999694824219,
+    "stop_loss": 13.4528,
+    "hedef": 19.0544,
+    "zaman": "2026-12-04 15:44",
     "karar": "AL"
   },
-  "GZNMI.IS": {
-    "giris_fiyat": 24.139999389648438,
-    "stop_loss": 22.1773,
-    "hedef": 28.0654,
-    "zaman": "2026-12-03 17:03",
+  "EUKYO.IS": {
+    "giris_fiyat": 9.5,
+    "stop_loss": 8.8549,
+    "hedef": 10.7903,
+    "zaman": "2026-12-04 15:44",
     "karar": "GÜÇLÜ AL"
   },
-  "RNPOL.IS": {
-    "giris_fiyat": 2.319999933242798,
-    "stop_loss": 2.1571,
-    "hedef": 2.6457,
-    "zaman": "2026-12-03 17:03",
+  "NUHCM.IS": {
+    "giris_fiyat": 174.0,
+    "stop_loss": 166.4155,
+    "hedef": 189.169,
+    "zaman": "2026-12-04 15:44",
+    "karar": "AL"
+  },
+  "POLHO.IS": {
+    "giris_fiyat": 16.0,
+    "stop_loss": 14.4603,
+    "hedef": 19.0794,
+    "zaman": "2026-12-04 15:44",
     "karar": "GÜÇLÜ AL"
+  },
+  "PRKAB.IS": {
+    "giris_fiyat": 20.360000610351562,
+    "stop_loss": 19.475,
+    "hedef": 22.1299,
+    "zaman": "2026-12-04 15:44",
+    "karar": "AL"
   }
 }
