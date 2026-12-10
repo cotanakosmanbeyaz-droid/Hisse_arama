@@ -13,20 +13,6 @@
     "zaman": "2026-12-03 08:47",
     "karar": "GÜÇLÜ AL"
   },
-  "AKENR.IS": {
-    "giris_fiyat": 7.340000152587891,
-    "stop_loss": 6.7617,
-    "hedef": 8.4966,
-    "zaman": "2026-12-04 15:44",
-    "karar": "GÜÇLÜ AL"
-  },
-  "QUICK.IS": {
-    "giris_fiyat": 50.099998474121094,
-    "stop_loss": 46.2441,
-    "hedef": 57.8118,
-    "zaman": "2026-12-09 01:13",
-    "karar": "GÜÇLÜ AL"
-  },
   "ANGEN.IS": {
     "giris_fiyat": 6.260000228881836,
     "stop_loss": 5.7891,
@@ -41,25 +27,67 @@
     "zaman": "2026-12-09 22:12",
     "karar": "GÜÇLÜ AL"
   },
-  "CMENT.IS": {
-    "giris_fiyat": 225.0,
-    "stop_loss": 223.7879,
-    "hedef": 227.4242,
-    "zaman": "2026-12-09 22:12",
-    "karar": "GÜÇLÜ AL"
-  },
-  "INFO.IS": {
-    "giris_fiyat": 0.9300000071525574,
-    "stop_loss": 0.8428,
-    "hedef": 1.1045,
-    "zaman": "2026-12-09 22:12",
-    "karar": "GÜÇLÜ AL"
-  },
   "RTALB.IS": {
     "giris_fiyat": 2.009999990463257,
     "stop_loss": 1.8695,
     "hedef": 2.291,
     "zaman": "2026-12-09 22:12",
     "karar": "AL"
+  },
+  "BANVT.IS": {
+    "giris_fiyat": 107.5,
+    "stop_loss": 101.6916,
+    "hedef": 119.1169,
+    "zaman": "2026-12-10 23:49",
+    "karar": "AL"
+  },
+  "BLUME.IS": {
+    "giris_fiyat": 31.799999237060547,
+    "stop_loss": 29.9369,
+    "hedef": 35.5263,
+    "zaman": "2026-12-10 23:49",
+    "karar": "GÜÇLÜ AL"
+  },
+  "ETILR.IS": {
+    "giris_fiyat": 6.539999961853027,
+    "stop_loss": 6.018,
+    "hedef": 7.584,
+    "zaman": "2026-12-10 23:49",
+    "karar": "AL"
+  },
+  "HDFGS.IS": {
+    "giris_fiyat": 1.3300000429153442,
+    "stop_loss": 1.2052,
+    "hedef": 1.5796,
+    "zaman": "2026-12-10 23:49",
+    "karar": "GÜÇLÜ AL"
+  },
+  "ISDMR.IS": {
+    "giris_fiyat": 51.54999923706055,
+    "stop_loss": 48.827,
+    "hedef": 56.9959,
+    "zaman": "2026-12-10 23:49",
+    "karar": "AL"
+  },
+  "IZMDC.IS": {
+    "giris_fiyat": 6.960000038146973,
+    "stop_loss": 6.495,
+    "hedef": 7.8901,
+    "zaman": "2026-12-10 23:49",
+    "karar": "GÜÇLÜ AL"
+  },
+  "MPARK.IS": {
+    "giris_fiyat": 440.75,
+    "stop_loss": 426.3165,
+    "hedef": 469.617,
+    "zaman": "2026-12-10 23:49",
+    "karar": "GÜÇLÜ AL"
+  },
+  "SARAE.IS": {
+    "giris_fiyat": 43.47999954223633,
+    "stop_loss": 39.4461,
+    "hedef": 51.5477,
+    "zaman": "2026-12-10 23:49",
+    "karar": "GÜÇLÜ AL"
   }
 }
