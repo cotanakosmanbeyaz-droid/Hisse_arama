@@ -62,32 +62,11 @@
     "zaman": "2026-12-10 23:49",
     "karar": "GÜÇLÜ AL"
   },
-  "BANVT.IS": {
-    "giris_fiyat": 107.5,
-    "stop_loss": 101.6916,
-    "hedef": 119.1169,
-    "zaman": "2026-12-11 02:22",
+  "INFO.IS": {
+    "giris_fiyat": 0.8999999761581421,
+    "stop_loss": 0.797,
+    "hedef": 1.1059,
+    "zaman": "2026-12-11 02:58",
     "karar": "AL"
-  },
-  "BLUME.IS": {
-    "giris_fiyat": 31.799999237060547,
-    "stop_loss": 29.9369,
-    "hedef": 35.5263,
-    "zaman": "2026-12-11 02:22",
-    "karar": "GÜÇLÜ AL"
-  },
-  "IZMDC.IS": {
-    "giris_fiyat": 6.960000038146973,
-    "stop_loss": 6.495,
-    "hedef": 7.8901,
-    "zaman": "2026-12-11 02:22",
-    "karar": "GÜÇLÜ AL"
-  },
-  "MPARK.IS": {
-    "giris_fiyat": 440.75,
-    "stop_loss": 426.3165,
-    "hedef": 469.617,
-    "zaman": "2026-12-11 02:22",
-    "karar": "GÜÇLÜ AL"
   }
 }
