@@ -83,11 +83,25 @@
     "zaman": "2026-12-12 00:16",
     "karar": "AL"
   },
-  "ACSEL.IS": {
-    "giris_fiyat": 84.4000015258789,
-    "stop_loss": 78.5034,
-    "hedef": 96.1932,
-    "zaman": "2026-12-12 06:22",
+  "HDFGS.IS": {
+    "giris_fiyat": 1.340000033378601,
+    "stop_loss": 1.2008,
+    "hedef": 1.6184,
+    "zaman": "2026-12-12 06:57",
+    "karar": "AL"
+  },
+  "ISDMR.IS": {
+    "giris_fiyat": 51.45000076293945,
+    "stop_loss": 48.4509,
+    "hedef": 57.4482,
+    "zaman": "2026-12-12 06:57",
     "karar": "GÜÇLÜ AL"
+  },
+  "ONCSM.IS": {
+    "giris_fiyat": 7.329999923706055,
+    "stop_loss": 6.6772,
+    "hedef": 8.6357,
+    "zaman": "2026-12-12 06:57",
+    "karar": "AL"
   }
 }
