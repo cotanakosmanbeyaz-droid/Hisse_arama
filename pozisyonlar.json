@@ -6,13 +6,6 @@
     "zaman": "2026-12-02 08:35",
     "karar": "AL"
   },
-  "ANGEN.IS": {
-    "giris_fiyat": 6.260000228881836,
-    "stop_loss": 5.7891,
-    "hedef": 7.2019,
-    "zaman": "2026-12-09 22:12",
-    "karar": "GÜÇLÜ AL"
-  },
   "ASELS.IS": {
     "giris_fiyat": 350.5,
     "stop_loss": 338.0041,
@@ -34,20 +27,6 @@
     "zaman": "2026-12-10 23:49",
     "karar": "AL"
   },
-  "HDFGS.IS": {
-    "giris_fiyat": 1.3300000429153442,
-    "stop_loss": 1.2052,
-    "hedef": 1.5796,
-    "zaman": "2026-12-10 23:49",
-    "karar": "GÜÇLÜ AL"
-  },
-  "ISDMR.IS": {
-    "giris_fiyat": 51.54999923706055,
-    "stop_loss": 48.827,
-    "hedef": 56.9959,
-    "zaman": "2026-12-10 23:49",
-    "karar": "AL"
-  },
   "SARAE.IS": {
     "giris_fiyat": 43.47999954223633,
     "stop_loss": 39.4461,
@@ -62,25 +41,53 @@
     "zaman": "2026-12-11 06:58",
     "karar": "AL"
   },
-  "ONCSM.IS": {
-    "giris_fiyat": 7.440000057220459,
-    "stop_loss": 6.808,
-    "hedef": 8.7039,
-    "zaman": "2026-12-11 06:58",
-    "karar": "AL"
-  },
-  "IZMDC.IS": {
-    "giris_fiyat": 6.929999828338623,
-    "stop_loss": 6.4682,
-    "hedef": 7.8536,
-    "zaman": "2026-12-11 07:29",
-    "karar": "AL"
-  },
   "RUZYE.IS": {
     "giris_fiyat": 4.360000133514404,
     "stop_loss": 4.0093,
     "hedef": 5.0614,
     "zaman": "2026-12-11 07:29",
     "karar": "GÜÇLÜ AL"
+  },
+  "ACSEL.IS": {
+    "giris_fiyat": 84.4000015258789,
+    "stop_loss": 78.5034,
+    "hedef": 96.1932,
+    "zaman": "2026-12-12 00:16",
+    "karar": "GÜÇLÜ AL"
+  },
+  "IHEVA.IS": {
+    "giris_fiyat": 1.809999942779541,
+    "stop_loss": 1.6572,
+    "hedef": 2.1157,
+    "zaman": "2026-12-12 00:16",
+    "karar": "GÜÇLÜ AL"
+  },
+  "IMASM.IS": {
+    "giris_fiyat": 1.399999976158142,
+    "stop_loss": 1.3128,
+    "hedef": 1.5744,
+    "zaman": "2026-12-12 00:16",
+    "karar": "GÜÇLÜ AL"
+  },
+  "TATGD.IS": {
+    "giris_fiyat": 14.770000457763672,
+    "stop_loss": 14.1181,
+    "hedef": 16.0737,
+    "zaman": "2026-12-12 00:16",
+    "karar": "AL"
+  },
+  "THYAO.IS": {
+    "giris_fiyat": 333.75,
+    "stop_loss": 323.2729,
+    "hedef": 354.7043,
+    "zaman": "2026-12-12 00:16",
+    "karar": "AL"
+  },
+  "TSPOR.IS": {
+    "giris_fiyat": 0.7400000095367432,
+    "stop_loss": 0.6997,
+    "hedef": 0.8206,
+    "zaman": "2026-12-12 00:16",
+    "karar": "AL"
   }
 }
