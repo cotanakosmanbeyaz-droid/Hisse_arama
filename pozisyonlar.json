@@ -104,13 +104,6 @@
     "zaman": "2026-12-15 09:32",
     "karar": "AL"
   },
-  "ASELS.IS": {
-    "giris_fiyat": 345.0,
-    "stop_loss": 331.3545,
-    "hedef": 372.291,
-    "zaman": "2026-12-15 09:32",
-    "karar": "AL"
-  },
   "BETAE.IS": {
     "giris_fiyat": 46.34000015258789,
     "stop_loss": 43.1942,
@@ -136,13 +129,6 @@
     "giris_fiyat": 5.909999847412109,
     "stop_loss": 5.514,
     "hedef": 6.702,
-    "zaman": "2026-12-15 09:32",
-    "karar": "AL"
-  },
-  "KAYSE.IS": {
-    "giris_fiyat": 2.059999942779541,
-    "stop_loss": 1.9644,
-    "hedef": 2.2512,
     "zaman": "2026-12-15 09:32",
     "karar": "AL"
   },
@@ -186,6 +172,27 @@
     "stop_loss": 455.9224,
     "hedef": 566.4053,
     "zaman": "2026-12-15 09:32",
+    "karar": "GÜÇLÜ AL"
+  },
+  "POLHO.IS": {
+    "giris_fiyat": 20.799999237060547,
+    "stop_loss": 18.9179,
+    "hedef": 24.5642,
+    "zaman": "2026-12-15 10:34",
+    "karar": "AL"
+  },
+  "RYSAS.IS": {
+    "giris_fiyat": 24.139999389648438,
+    "stop_loss": 22.9881,
+    "hedef": 26.4438,
+    "zaman": "2026-12-15 10:34",
+    "karar": "AL"
+  },
+  "THYAO.IS": {
+    "giris_fiyat": 331.75,
+    "stop_loss": 321.6694,
+    "hedef": 351.9112,
+    "zaman": "2026-12-15 10:34",
     "karar": "GÜÇLÜ AL"
   }
 }
