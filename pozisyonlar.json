@@ -62,24 +62,10 @@
     "zaman": "2026-12-12 07:25",
     "karar": "GÜÇLÜ AL"
   },
-  "DOHOL.IS": {
-    "giris_fiyat": 15.140000343322754,
-    "stop_loss": 14.6076,
-    "hedef": 16.2049,
-    "zaman": "2026-12-15 03:18",
-    "karar": "AL"
-  },
   "ISDMR.IS": {
     "giris_fiyat": 51.900001525878906,
     "stop_loss": 48.7305,
     "hedef": 58.239,
-    "zaman": "2026-12-15 03:18",
-    "karar": "GÜÇLÜ AL"
-  },
-  "PAMEL.IS": {
-    "giris_fiyat": 40.47999954223633,
-    "stop_loss": 37.4026,
-    "hedef": 46.6349,
     "zaman": "2026-12-15 03:18",
     "karar": "GÜÇLÜ AL"
   },
@@ -88,6 +74,13 @@
     "stop_loss": 5.1528,
     "hedef": 6.4044,
     "zaman": "2026-12-15 03:18",
+    "karar": "GÜÇLÜ AL"
+  },
+  "SARAE.IS": {
+    "giris_fiyat": 45.0,
+    "stop_loss": 40.3457,
+    "hedef": 54.3087,
+    "zaman": "2026-12-15 04:30",
     "karar": "GÜÇLÜ AL"
   }
 }
