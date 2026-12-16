@@ -188,32 +188,11 @@
     "zaman": "2026-12-16 17:51",
     "karar": "GÜÇLÜ AL"
   },
-  "ANGEN.IS": {
-    "giris_fiyat": 7.199999809265137,
-    "stop_loss": 6.4975,
-    "hedef": 8.6051,
-    "zaman": "2026-12-16 19:19",
+  "IZENR.IS": {
+    "giris_fiyat": 3.8299999237060547,
+    "stop_loss": 3.5818,
+    "hedef": 4.3264,
+    "zaman": "2026-12-16 19:44",
     "karar": "GÜÇLÜ AL"
-  },
-  "PLTUR.IS": {
-    "giris_fiyat": 14.550000190734863,
-    "stop_loss": 13.761,
-    "hedef": 16.1281,
-    "zaman": "2026-12-16 19:19",
-    "karar": "GÜÇLÜ AL"
-  },
-  "RUZYE.IS": {
-    "giris_fiyat": 5.119999885559082,
-    "stop_loss": 4.6026,
-    "hedef": 6.1548,
-    "zaman": "2026-12-16 19:19",
-    "karar": "GÜÇLÜ AL"
-  },
-  "YATAS.IS": {
-    "giris_fiyat": 18.6200008392334,
-    "stop_loss": 17.7576,
-    "hedef": 20.3449,
-    "zaman": "2026-12-16 19:19",
-    "karar": "AL"
   }
 }
