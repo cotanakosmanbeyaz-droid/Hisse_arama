@@ -13,27 +13,6 @@
     "zaman": "2026-12-15 03:18",
     "karar": "GÜÇLÜ AL"
   },
-  "PAMEL.IS": {
-    "giris_fiyat": 40.47999954223633,
-    "stop_loss": 37.4026,
-    "hedef": 46.6349,
-    "zaman": "2026-12-15 06:14",
-    "karar": "GÜÇLÜ AL"
-  },
-  "MANAS.IS": {
-    "giris_fiyat": 5.360000133514404,
-    "stop_loss": 4.8117,
-    "hedef": 6.4566,
-    "zaman": "2026-12-15 08:24",
-    "karar": "AL"
-  },
-  "AHGAZ.IS": {
-    "giris_fiyat": 47.880001068115234,
-    "stop_loss": 46.7665,
-    "hedef": 50.107,
-    "zaman": "2026-12-15 09:32",
-    "karar": "AL"
-  },
   "BETAE.IS": {
     "giris_fiyat": 46.34000015258789,
     "stop_loss": 43.1942,
@@ -69,13 +48,6 @@
     "zaman": "2026-12-15 09:32",
     "karar": "GÜÇLÜ AL"
   },
-  "VERUS.IS": {
-    "giris_fiyat": 492.75,
-    "stop_loss": 455.9224,
-    "hedef": 566.4053,
-    "zaman": "2026-12-15 09:32",
-    "karar": "GÜÇLÜ AL"
-  },
   "POLHO.IS": {
     "giris_fiyat": 20.799999237060547,
     "stop_loss": 18.9179,
@@ -101,13 +73,6 @@
     "giris_fiyat": 680.5,
     "stop_loss": 655.2828,
     "hedef": 730.9343,
-    "zaman": "2026-12-15 11:53",
-    "karar": "GÜÇLÜ AL"
-  },
-  "DENGE.IS": {
-    "giris_fiyat": 1.409999966621399,
-    "stop_loss": 1.316,
-    "hedef": 1.5979,
     "zaman": "2026-12-15 11:53",
     "karar": "GÜÇLÜ AL"
   },
@@ -146,13 +111,6 @@
     "zaman": "2026-12-16 02:51",
     "karar": "AL"
   },
-  "TURGG.IS": {
-    "giris_fiyat": 24.959999084472656,
-    "stop_loss": 22.9151,
-    "hedef": 29.0498,
-    "zaman": "2026-12-16 02:51",
-    "karar": "GÜÇLÜ AL"
-  },
   "BTCIM.IS": {
     "giris_fiyat": 1.809999942779541,
     "stop_loss": 1.7078,
@@ -160,31 +118,10 @@
     "zaman": "2026-12-16 17:51",
     "karar": "AL"
   },
-  "EGEGY.IS": {
-    "giris_fiyat": 21.0,
-    "stop_loss": 19.8789,
-    "hedef": 23.2423,
-    "zaman": "2026-12-16 17:51",
-    "karar": "AL"
-  },
-  "HEDEF.IS": {
-    "giris_fiyat": 6.230000019073486,
-    "stop_loss": 5.4218,
-    "hedef": 7.8465,
-    "zaman": "2026-12-16 17:51",
-    "karar": "GÜÇLÜ AL"
-  },
   "KRPLS.IS": {
     "giris_fiyat": 11.0,
     "stop_loss": 10.2923,
     "hedef": 12.4154,
-    "zaman": "2026-12-16 17:51",
-    "karar": "GÜÇLÜ AL"
-  },
-  "MERKO.IS": {
-    "giris_fiyat": 0.9399999976158142,
-    "stop_loss": 0.8736,
-    "hedef": 1.0729,
     "zaman": "2026-12-16 17:51",
     "karar": "GÜÇLÜ AL"
   },
@@ -214,6 +151,27 @@
     "stop_loss": 17.7576,
     "hedef": 20.3449,
     "zaman": "2026-12-16 22:31",
+    "karar": "AL"
+  },
+  "BRLSM.IS": {
+    "giris_fiyat": 8.619999885559082,
+    "stop_loss": 8.1318,
+    "hedef": 9.5965,
+    "zaman": "2026-12-17 14:53",
+    "karar": "AL"
+  },
+  "RTALB.IS": {
+    "giris_fiyat": 2.7200000286102295,
+    "stop_loss": 2.4711,
+    "hedef": 3.2178,
+    "zaman": "2026-12-17 14:53",
+    "karar": "AL"
+  },
+  "VKGYO.IS": {
+    "giris_fiyat": 1.4700000286102295,
+    "stop_loss": 1.4042,
+    "hedef": 1.6017,
+    "zaman": "2026-12-17 14:53",
     "karar": "AL"
   }
 }
