@@ -1,11 +1,4 @@
 {
-  "IMASM.IS": {
-    "giris_fiyat": 1.399999976158142,
-    "stop_loss": 1.3128,
-    "hedef": 1.5744,
-    "zaman": "2026-12-12 00:16",
-    "karar": "GÜÇLÜ AL"
-  },
   "SANFM.IS": {
     "giris_fiyat": 5.570000171661377,
     "stop_loss": 5.1528,
@@ -19,13 +12,6 @@
     "hedef": 52.6316,
     "zaman": "2026-12-15 09:32",
     "karar": "AL"
-  },
-  "FLAP.IS": {
-    "giris_fiyat": 2.569999933242798,
-    "stop_loss": 2.348,
-    "hedef": 3.0139,
-    "zaman": "2026-12-15 09:32",
-    "karar": "GÜÇLÜ AL"
   },
   "MPARK.IS": {
     "giris_fiyat": 450.5,
@@ -125,13 +111,6 @@
     "zaman": "2026-12-16 17:51",
     "karar": "GÜÇLÜ AL"
   },
-  "ANGEN.IS": {
-    "giris_fiyat": 7.199999809265137,
-    "stop_loss": 6.4975,
-    "hedef": 8.6051,
-    "zaman": "2026-12-16 22:31",
-    "karar": "GÜÇLÜ AL"
-  },
   "PLTUR.IS": {
     "giris_fiyat": 14.550000190734863,
     "stop_loss": 13.761,
@@ -172,6 +151,13 @@
     "stop_loss": 1.4042,
     "hedef": 1.6017,
     "zaman": "2026-12-17 14:53",
+    "karar": "AL"
+  },
+  "MERKO.IS": {
+    "giris_fiyat": 1.0199999809265137,
+    "stop_loss": 0.9436,
+    "hedef": 1.1729,
+    "zaman": "2026-12-17 15:39",
     "karar": "AL"
   }
 }
