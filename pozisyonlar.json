@@ -146,18 +146,18 @@
     "zaman": "2026-12-18 15:38",
     "karar": "AL"
   },
-  "KLSYN.IS": {
-    "giris_fiyat": 14.34000015258789,
-    "stop_loss": 13.8261,
-    "hedef": 15.3677,
-    "zaman": "2026-12-18 15:38",
-    "karar": "AL"
-  },
   "KRTEK.IS": {
     "giris_fiyat": 5.0,
     "stop_loss": 4.4866,
     "hedef": 6.0267,
     "zaman": "2026-12-18 15:38",
+    "karar": "GÜÇLÜ AL"
+  },
+  "EDATA.IS": {
+    "giris_fiyat": 3.5899999141693115,
+    "stop_loss": 3.2861,
+    "hedef": 4.1978,
+    "zaman": "2026-12-18 16:00",
     "karar": "GÜÇLÜ AL"
   }
 }
