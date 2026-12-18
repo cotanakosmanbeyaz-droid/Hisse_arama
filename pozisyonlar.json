@@ -41,27 +41,6 @@
     "zaman": "2026-12-15 11:53",
     "karar": "GÜÇLÜ AL"
   },
-  "BALSU.IS": {
-    "giris_fiyat": 6.059999942779541,
-    "stop_loss": 5.6312,
-    "hedef": 6.9176,
-    "zaman": "2026-12-16 02:51",
-    "karar": "AL"
-  },
-  "CELHA.IS": {
-    "giris_fiyat": 32.5,
-    "stop_loss": 31.1837,
-    "hedef": 35.1326,
-    "zaman": "2026-12-16 02:51",
-    "karar": "AL"
-  },
-  "KRTEK.IS": {
-    "giris_fiyat": 4.409999847412109,
-    "stop_loss": 4.1116,
-    "hedef": 5.0068,
-    "zaman": "2026-12-16 02:51",
-    "karar": "AL"
-  },
   "SANEL.IS": {
     "giris_fiyat": 27.8799991607666,
     "stop_loss": 25.8909,
@@ -101,13 +80,6 @@
     "giris_fiyat": 1214.0,
     "stop_loss": 1158.8443,
     "hedef": 1324.3115,
-    "zaman": "2026-12-18 13:42",
-    "karar": "AL"
-  },
-  "CIMSA.IS": {
-    "giris_fiyat": 40.720001220703125,
-    "stop_loss": 39.4787,
-    "hedef": 43.2027,
     "zaman": "2026-12-18 13:42",
     "karar": "AL"
   },
@@ -159,5 +131,12 @@
     "hedef": 388.6831,
     "zaman": "2026-12-18 13:42",
     "karar": "AL"
+  },
+  "EDATA.IS": {
+    "giris_fiyat": 3.7100000381469727,
+    "stop_loss": 3.4132,
+    "hedef": 4.3036,
+    "zaman": "2026-12-18 14:41",
+    "karar": "GÜÇLÜ AL"
   }
 }
