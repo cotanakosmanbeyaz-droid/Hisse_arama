@@ -48,13 +48,6 @@
     "zaman": "2026-12-18 13:42",
     "karar": "AL"
   },
-  "DGGYO.IS": {
-    "giris_fiyat": 21.940000534057617,
-    "stop_loss": 20.551,
-    "hedef": 24.7179,
-    "zaman": "2026-12-18 13:42",
-    "karar": "AL"
-  },
   "DOHOL.IS": {
     "giris_fiyat": 17.549999237060547,
     "stop_loss": 16.7609,
@@ -69,33 +62,12 @@
     "zaman": "2026-12-18 13:42",
     "karar": "GÜÇLÜ AL"
   },
-  "SAMAT.IS": {
-    "giris_fiyat": 3.630000114440918,
-    "stop_loss": 3.2894,
-    "hedef": 4.3111,
-    "zaman": "2026-12-18 13:42",
-    "karar": "AL"
-  },
   "SELEC.IS": {
     "giris_fiyat": 104.5,
     "stop_loss": 94.5182,
     "hedef": 124.4636,
     "zaman": "2026-12-18 13:42",
     "karar": "GÜÇLÜ AL"
-  },
-  "TTRAK.IS": {
-    "giris_fiyat": 353.25,
-    "stop_loss": 335.5335,
-    "hedef": 388.6831,
-    "zaman": "2026-12-18 13:42",
-    "karar": "AL"
-  },
-  "DGNMO.IS": {
-    "giris_fiyat": 6.179999828338623,
-    "stop_loss": 5.6497,
-    "hedef": 7.2407,
-    "zaman": "2026-12-18 15:38",
-    "karar": "AL"
   },
   "KLSYN.IS": {
     "giris_fiyat": 14.34000015258789,
@@ -108,13 +80,6 @@
     "giris_fiyat": 7.349999904632568,
     "stop_loss": 7.0558,
     "hedef": 7.9383,
-    "zaman": "2026-12-21 16:43",
-    "karar": "GÜÇLÜ AL"
-  },
-  "KONKA.IS": {
-    "giris_fiyat": 6.460000038146973,
-    "stop_loss": 6.11,
-    "hedef": 7.16,
     "zaman": "2026-12-21 16:43",
     "karar": "GÜÇLÜ AL"
   },
@@ -145,12 +110,5 @@
     "hedef": 211.8782,
     "zaman": "2026-12-21 22:26",
     "karar": "GÜÇLÜ AL"
-  },
-  "GOKNR.IS": {
-    "giris_fiyat": 11.0,
-    "stop_loss": 10.5585,
-    "hedef": 11.883,
-    "zaman": "2026-12-21 22:26",
-    "karar": "AL"
   }
 }
