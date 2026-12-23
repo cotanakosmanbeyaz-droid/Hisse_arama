@@ -103,5 +103,19 @@
     "hedef": 75.5737,
     "zaman": "2026-12-23 15:31",
     "karar": "GÜÇLÜ AL"
+  },
+  "FLAP.IS": {
+    "giris_fiyat": 2.7300000190734863,
+    "stop_loss": 2.4598,
+    "hedef": 3.2705,
+    "zaman": "2026-12-23 16:57",
+    "karar": "AL"
+  },
+  "ISMEN.IS": {
+    "giris_fiyat": 25.420000076293945,
+    "stop_loss": 24.5178,
+    "hedef": 27.2244,
+    "zaman": "2026-12-23 16:57",
+    "karar": "AL"
   }
 }
