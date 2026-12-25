@@ -1,11 +1,4 @@
 {
-  "PGSUS.IS": {
-    "giris_fiyat": 160.0,
-    "stop_loss": 154.1332,
-    "hedef": 171.7337,
-    "zaman": "2026-12-15 09:32",
-    "karar": "AL"
-  },
   "THYAO.IS": {
     "giris_fiyat": 331.75,
     "stop_loss": 321.6694,
@@ -48,20 +41,6 @@
     "zaman": "2026-12-21 16:43",
     "karar": "GÜÇLÜ AL"
   },
-  "LXGYO.IS": {
-    "giris_fiyat": 5.480000019073486,
-    "stop_loss": 5.1055,
-    "hedef": 6.229,
-    "zaman": "2026-12-22 15:34",
-    "karar": "GÜÇLÜ AL"
-  },
-  "ADEL.IS": {
-    "giris_fiyat": 20.600000381469727,
-    "stop_loss": 19.1298,
-    "hedef": 23.5405,
-    "zaman": "2026-12-23 14:42",
-    "karar": "GÜÇLÜ AL"
-  },
   "QUICK.IS": {
     "giris_fiyat": 50.20000076293945,
     "stop_loss": 47.2467,
@@ -90,20 +69,6 @@
     "zaman": "2026-12-23 15:31",
     "karar": "GÜÇLÜ AL"
   },
-  "DEVA.IS": {
-    "giris_fiyat": 68.94999694824219,
-    "stop_loss": 65.6382,
-    "hedef": 75.5737,
-    "zaman": "2026-12-23 15:31",
-    "karar": "GÜÇLÜ AL"
-  },
-  "BETAE.IS": {
-    "giris_fiyat": 46.65999984741211,
-    "stop_loss": 43.9383,
-    "hedef": 52.1035,
-    "zaman": "2026-12-24 15:27",
-    "karar": "GÜÇLÜ AL"
-  },
   "EGEPO.IS": {
     "giris_fiyat": 4.260000228881836,
     "stop_loss": 3.8806,
@@ -117,5 +82,47 @@
     "hedef": 99.6568,
     "zaman": "2026-12-24 15:27",
     "karar": "AL"
+  },
+  "ELITE.IS": {
+    "giris_fiyat": 17.969999313354492,
+    "stop_loss": 17.2401,
+    "hedef": 19.4299,
+    "zaman": "2026-12-25 14:35",
+    "karar": "AL"
+  },
+  "EUKYO.IS": {
+    "giris_fiyat": 9.0600004196167,
+    "stop_loss": 8.6185,
+    "hedef": 9.9431,
+    "zaman": "2026-12-25 14:35",
+    "karar": "GÜÇLÜ AL"
+  },
+  "PENGD.IS": {
+    "giris_fiyat": 5.989999771118164,
+    "stop_loss": 5.6419,
+    "hedef": 6.6861,
+    "zaman": "2026-12-25 14:35",
+    "karar": "GÜÇLÜ AL"
+  },
+  "SOKE.IS": {
+    "giris_fiyat": 6.849999904632568,
+    "stop_loss": 6.4602,
+    "hedef": 7.6295,
+    "zaman": "2026-12-25 14:35",
+    "karar": "GÜÇLÜ AL"
+  },
+  "TRILC.IS": {
+    "giris_fiyat": 0.7300000190734863,
+    "stop_loss": 0.7055,
+    "hedef": 0.7789,
+    "zaman": "2026-12-25 14:35",
+    "karar": "GÜÇLÜ AL"
+  },
+  "ULUUN.IS": {
+    "giris_fiyat": 5.610000133514404,
+    "stop_loss": 5.3006,
+    "hedef": 6.2289,
+    "zaman": "2026-12-25 14:35",
+    "karar": "GÜÇLÜ AL"
   }
 }
