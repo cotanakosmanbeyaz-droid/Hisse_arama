@@ -111,25 +111,46 @@
     "zaman": "2026-12-25 15:29",
     "karar": "GÜÇLÜ AL"
   },
-  "ELITE.IS": {
-    "giris_fiyat": 17.81999969482422,
-    "stop_loss": 17.0901,
-    "hedef": 19.2799,
-    "zaman": "2026-12-25 19:13",
+  "DEVA.IS": {
+    "giris_fiyat": 76.69999694824219,
+    "stop_loss": 72.157,
+    "hedef": 85.786,
+    "zaman": "2026-12-25 19:35",
+    "karar": "GÜÇLÜ AL"
+  },
+  "ECILC.IS": {
+    "giris_fiyat": 47.720001220703125,
+    "stop_loss": 45.4205,
+    "hedef": 52.3189,
+    "zaman": "2026-12-25 19:35",
     "karar": "AL"
   },
-  "PENGD.IS": {
-    "giris_fiyat": 5.960000038146973,
-    "stop_loss": 5.6091,
-    "hedef": 6.6619,
-    "zaman": "2026-12-25 19:13",
+  "ECZYT.IS": {
+    "giris_fiyat": 145.39999389648438,
+    "stop_loss": 137.2118,
+    "hedef": 161.7763,
+    "zaman": "2026-12-25 19:35",
+    "karar": "AL"
+  },
+  "FADE.IS": {
+    "giris_fiyat": 7.989999771118164,
+    "stop_loss": 7.6067,
+    "hedef": 8.7566,
+    "zaman": "2026-12-25 19:35",
+    "karar": "AL"
+  },
+  "GLRMK.IS": {
+    "giris_fiyat": 121.9000015258789,
+    "stop_loss": 116.6613,
+    "hedef": 132.3774,
+    "zaman": "2026-12-25 19:35",
     "karar": "GÜÇLÜ AL"
   },
-  "SOKE.IS": {
-    "giris_fiyat": 6.840000152587891,
-    "stop_loss": 6.4474,
-    "hedef": 7.6252,
-    "zaman": "2026-12-25 19:13",
-    "karar": "GÜÇLÜ AL"
+  "PNSUT.IS": {
+    "giris_fiyat": 8.270000457763672,
+    "stop_loss": 7.9849,
+    "hedef": 8.8403,
+    "zaman": "2026-12-25 19:35",
+    "karar": "AL"
   }
 }
