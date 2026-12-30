@@ -6,13 +6,6 @@
     "zaman": "2026-12-15 11:53",
     "karar": "GÜÇLÜ AL"
   },
-  "AGESA.IS": {
-    "giris_fiyat": 205.89999389648438,
-    "stop_loss": 199.0508,
-    "hedef": 219.5984,
-    "zaman": "2026-12-23 15:31",
-    "karar": "GÜÇLÜ AL"
-  },
   "ISBIR.IS": {
     "giris_fiyat": 42.20000076293945,
     "stop_loss": 40.6003,
@@ -83,20 +76,6 @@
     "zaman": "2026-12-29 15:40",
     "karar": "AL"
   },
-  "ASELS.IS": {
-    "giris_fiyat": 396.25,
-    "stop_loss": 384.4756,
-    "hedef": 419.7987,
-    "zaman": "2026-12-29 15:40",
-    "karar": "AL"
-  },
-  "AZTEK.IS": {
-    "giris_fiyat": 2.1700000762939453,
-    "stop_loss": 2.0461,
-    "hedef": 2.4178,
-    "zaman": "2026-12-29 15:40",
-    "karar": "AL"
-  },
   "BLUME.IS": {
     "giris_fiyat": 32.65999984741211,
     "stop_loss": 30.9763,
@@ -108,13 +87,6 @@
     "giris_fiyat": 3.890000104904175,
     "stop_loss": 3.7961,
     "hedef": 4.0778,
-    "zaman": "2026-12-29 15:40",
-    "karar": "GÜÇLÜ AL"
-  },
-  "IMASM.IS": {
-    "giris_fiyat": 1.5800000429153442,
-    "stop_loss": 1.489,
-    "hedef": 1.7619,
     "zaman": "2026-12-29 15:40",
     "karar": "GÜÇLÜ AL"
   },
@@ -153,13 +125,6 @@
     "zaman": "2026-12-29 15:40",
     "karar": "GÜÇLÜ AL"
   },
-  "ULKER.IS": {
-    "giris_fiyat": 61.29999923706055,
-    "stop_loss": 59.2436,
-    "hedef": 65.4128,
-    "zaman": "2026-12-29 15:40",
-    "karar": "AL"
-  },
   "ULUFA.IS": {
     "giris_fiyat": 1.5399999618530273,
     "stop_loss": 1.4776,
@@ -187,20 +152,6 @@
     "hedef": 20.0486,
     "zaman": "2026-12-29 21:46",
     "karar": "GÜÇLÜ AL"
-  },
-  "A1CAP.IS": {
-    "giris_fiyat": 2.819999933242798,
-    "stop_loss": 2.5821,
-    "hedef": 3.2958,
-    "zaman": "2026-12-30 14:56",
-    "karar": "GÜÇLÜ AL"
-  },
-  "ALARK.IS": {
-    "giris_fiyat": 105.5,
-    "stop_loss": 102.4197,
-    "hedef": 111.6606,
-    "zaman": "2026-12-30 14:56",
-    "karar": "AL"
   },
   "ATATP.IS": {
     "giris_fiyat": 189.8000030517578,
@@ -265,11 +216,88 @@
     "zaman": "2026-12-30 14:56",
     "karar": "GÜÇLÜ AL"
   },
-  "YUNSA.IS": {
-    "giris_fiyat": 6.380000114440918,
-    "stop_loss": 6.1018,
-    "hedef": 6.9364,
-    "zaman": "2026-12-30 14:56",
+  "ANSGR.IS": {
+    "giris_fiyat": 23.040000915527344,
+    "stop_loss": 22.1949,
+    "hedef": 24.7301,
+    "zaman": "2026-12-30 15:47",
+    "karar": "AL"
+  },
+  "CANTE.IS": {
+    "giris_fiyat": 0.8199999928474426,
+    "stop_loss": 0.7832,
+    "hedef": 0.8936,
+    "zaman": "2026-12-30 15:47",
+    "karar": "AL"
+  },
+  "CMENT.IS": {
+    "giris_fiyat": 235.0,
+    "stop_loss": 230.053,
+    "hedef": 244.894,
+    "zaman": "2026-12-30 15:47",
+    "karar": "GÜÇLÜ AL"
+  },
+  "EGEPO.IS": {
+    "giris_fiyat": 4.769999980926514,
+    "stop_loss": 4.2535,
+    "hedef": 5.803,
+    "zaman": "2026-12-30 15:47",
+    "karar": "GÜÇLÜ AL"
+  },
+  "HLGYO.IS": {
+    "giris_fiyat": 1.9700000286102295,
+    "stop_loss": 1.8981,
+    "hedef": 2.1139,
+    "zaman": "2026-12-30 15:47",
+    "karar": "AL"
+  },
+  "ICBCT.IS": {
+    "giris_fiyat": 10.079999923706055,
+    "stop_loss": 9.6616,
+    "hedef": 10.9169,
+    "zaman": "2026-12-30 15:47",
+    "karar": "AL"
+  },
+  "NETAS.IS": {
+    "giris_fiyat": 51.5,
+    "stop_loss": 48.1685,
+    "hedef": 58.163,
+    "zaman": "2026-12-30 15:47",
+    "karar": "GÜÇLÜ AL"
+  },
+  "RNPOL.IS": {
+    "giris_fiyat": 2.430000066757202,
+    "stop_loss": 2.2639,
+    "hedef": 2.7622,
+    "zaman": "2026-12-30 15:47",
+    "karar": "GÜÇLÜ AL"
+  },
+  "SKBNK.IS": {
+    "giris_fiyat": 3.5399999618530273,
+    "stop_loss": 3.3586,
+    "hedef": 3.9027,
+    "zaman": "2026-12-30 15:47",
+    "karar": "AL"
+  },
+  "TATGD.IS": {
+    "giris_fiyat": 15.369999885559082,
+    "stop_loss": 14.7358,
+    "hedef": 16.6384,
+    "zaman": "2026-12-30 15:47",
+    "karar": "AL"
+  },
+  "VERUS.IS": {
+    "giris_fiyat": 510.0,
+    "stop_loss": 477.8781,
+    "hedef": 574.2437,
+    "zaman": "2026-12-30 15:47",
+    "karar": "AL"
+  },
+  "VRGYO.IS": {
+    "giris_fiyat": 0.800000011920929,
+    "stop_loss": 0.7398,
+    "hedef": 0.9204,
+    "zaman": "2026-12-30 15:47",
     "karar": "AL"
   }
 }
