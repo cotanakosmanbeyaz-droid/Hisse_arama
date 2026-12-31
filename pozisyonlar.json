@@ -1,11 +1,4 @@
 {
-  "TOASO.IS": {
-    "giris_fiyat": 280.25,
-    "stop_loss": 267.4165,
-    "hedef": 305.917,
-    "zaman": "2026-12-15 11:53",
-    "karar": "GÜÇLÜ AL"
-  },
   "ISBIR.IS": {
     "giris_fiyat": 42.20000076293945,
     "stop_loss": 40.6003,
@@ -18,13 +11,6 @@
     "stop_loss": 17.0901,
     "hedef": 19.2799,
     "zaman": "2026-12-25 20:27",
-    "karar": "AL"
-  },
-  "AYDEM.IS": {
-    "giris_fiyat": 16.290000915527344,
-    "stop_loss": 15.5457,
-    "hedef": 17.7786,
-    "zaman": "2026-12-28 17:34",
     "karar": "AL"
   },
   "BIOEN.IS": {
@@ -80,13 +66,6 @@
     "giris_fiyat": 32.65999984741211,
     "stop_loss": 30.9763,
     "hedef": 36.0275,
-    "zaman": "2026-12-29 15:40",
-    "karar": "GÜÇLÜ AL"
-  },
-  "GSDHO.IS": {
-    "giris_fiyat": 3.890000104904175,
-    "stop_loss": 3.7961,
-    "hedef": 4.0778,
     "zaman": "2026-12-29 15:40",
     "karar": "GÜÇLÜ AL"
   },
@@ -181,13 +160,6 @@
     "zaman": "2026-12-30 14:56",
     "karar": "GÜÇLÜ AL"
   },
-  "ISMEN.IS": {
-    "giris_fiyat": 28.639999389648438,
-    "stop_loss": 27.5592,
-    "hedef": 30.8016,
-    "zaman": "2026-12-30 14:56",
-    "karar": "AL"
-  },
   "KSTUR.IS": {
     "giris_fiyat": 1400.0,
     "stop_loss": 1322.2856,
@@ -229,13 +201,6 @@
     "hedef": 0.8936,
     "zaman": "2026-12-30 15:47",
     "karar": "AL"
-  },
-  "CMENT.IS": {
-    "giris_fiyat": 235.0,
-    "stop_loss": 230.053,
-    "hedef": 244.894,
-    "zaman": "2026-12-30 15:47",
-    "karar": "GÜÇLÜ AL"
   },
   "EGEPO.IS": {
     "giris_fiyat": 4.769999980926514,
@@ -298,6 +263,195 @@
     "stop_loss": 6.0818,
     "hedef": 6.9164,
     "zaman": "2026-12-30 21:05",
+    "karar": "AL"
+  },
+  "AKBNK.IS": {
+    "giris_fiyat": 61.04999923706055,
+    "stop_loss": 59.234,
+    "hedef": 64.6819,
+    "zaman": "2026-12-31 15:08",
+    "karar": "GÜÇLÜ AL"
+  },
+  "BVSAN.IS": {
+    "giris_fiyat": 55.099998474121094,
+    "stop_loss": 52.568,
+    "hedef": 60.164,
+    "zaman": "2026-12-31 15:08",
+    "karar": "AL"
+  },
+  "CLEBI.IS": {
+    "giris_fiyat": 1276.0,
+    "stop_loss": 1231.2142,
+    "hedef": 1365.5716,
+    "zaman": "2026-12-31 15:08",
+    "karar": "GÜÇLÜ AL"
+  },
+  "EKGYO.IS": {
+    "giris_fiyat": 15.779999732971191,
+    "stop_loss": 15.231,
+    "hedef": 16.878,
+    "zaman": "2026-12-31 15:08",
+    "karar": "GÜÇLÜ AL"
+  },
+  "ENKAI.IS": {
+    "giris_fiyat": 82.25,
+    "stop_loss": 79.8329,
+    "hedef": 87.0842,
+    "zaman": "2026-12-31 15:08",
+    "karar": "AL"
+  },
+  "GARAN.IS": {
+    "giris_fiyat": 142.3000030517578,
+    "stop_loss": 138.5298,
+    "hedef": 149.8403,
+    "zaman": "2026-12-31 15:08",
+    "karar": "AL"
+  },
+  "GENKM.IS": {
+    "giris_fiyat": 5.78000020980835,
+    "stop_loss": 5.5211,
+    "hedef": 6.2978,
+    "zaman": "2026-12-31 15:08",
+    "karar": "AL"
+  },
+  "HEKTS.IS": {
+    "giris_fiyat": 1.5800000429153442,
+    "stop_loss": 1.5098,
+    "hedef": 1.7204,
+    "zaman": "2026-12-31 15:08",
+    "karar": "GÜÇLÜ AL"
+  },
+  "ISDMR.IS": {
+    "giris_fiyat": 52.29999923706055,
+    "stop_loss": 50.6889,
+    "hedef": 55.5222,
+    "zaman": "2026-12-31 15:08",
+    "karar": "GÜÇLÜ AL"
+  },
+  "ISFIN.IS": {
+    "giris_fiyat": 13.899999618530273,
+    "stop_loss": 13.3227,
+    "hedef": 15.0547,
+    "zaman": "2026-12-31 15:08",
+    "karar": "GÜÇLÜ AL"
+  },
+  "KAYSE.IS": {
+    "giris_fiyat": 1.9700000286102295,
+    "stop_loss": 1.8604,
+    "hedef": 2.1893,
+    "zaman": "2026-12-31 15:08",
+    "karar": "AL"
+  },
+  "KONKA.IS": {
+    "giris_fiyat": 6.630000114440918,
+    "stop_loss": 6.3499,
+    "hedef": 7.1902,
+    "zaman": "2026-12-31 15:08",
+    "karar": "AL"
+  },
+  "LOGO.IS": {
+    "giris_fiyat": 123.69999694824219,
+    "stop_loss": 118.6459,
+    "hedef": 133.8081,
+    "zaman": "2026-12-31 15:08",
+    "karar": "AL"
+  },
+  "MAKTK.IS": {
+    "giris_fiyat": 4.920000076293945,
+    "stop_loss": 4.6481,
+    "hedef": 5.4637,
+    "zaman": "2026-12-31 15:08",
+    "karar": "AL"
+  },
+  "NETAS.IS": {
+    "giris_fiyat": 52.349998474121094,
+    "stop_loss": 49.1357,
+    "hedef": 58.7786,
+    "zaman": "2026-12-31 15:08",
+    "karar": "AL"
+  },
+  "PAMEL.IS": {
+    "giris_fiyat": 41.08000183105469,
+    "stop_loss": 38.4862,
+    "hedef": 46.2677,
+    "zaman": "2026-12-31 15:08",
+    "karar": "GÜÇLÜ AL"
+  },
+  "PETUN.IS": {
+    "giris_fiyat": 8.670000076293945,
+    "stop_loss": 8.2869,
+    "hedef": 9.4362,
+    "zaman": "2026-12-31 15:08",
+    "karar": "GÜÇLÜ AL"
+  },
+  "PNSUT.IS": {
+    "giris_fiyat": 8.579999923706055,
+    "stop_loss": 8.3039,
+    "hedef": 9.1323,
+    "zaman": "2026-12-31 15:08",
+    "karar": "AL"
+  },
+  "RYSAS.IS": {
+    "giris_fiyat": 24.739999771118164,
+    "stop_loss": 23.7629,
+    "hedef": 26.6942,
+    "zaman": "2026-12-31 15:08",
+    "karar": "AL"
+  },
+  "SAHOL.IS": {
+    "giris_fiyat": 78.19999694824219,
+    "stop_loss": 76.1526,
+    "hedef": 82.2948,
+    "zaman": "2026-12-31 15:08",
+    "karar": "AL"
+  },
+  "SARAE.IS": {
+    "giris_fiyat": 44.220001220703125,
+    "stop_loss": 40.9768,
+    "hedef": 50.7065,
+    "zaman": "2026-12-31 15:08",
+    "karar": "GÜÇLÜ AL"
+  },
+  "SISE.IS": {
+    "giris_fiyat": 32.880001068115234,
+    "stop_loss": 31.8783,
+    "hedef": 34.8834,
+    "zaman": "2026-12-31 15:08",
+    "karar": "GÜÇLÜ AL"
+  },
+  "TMSN.IS": {
+    "giris_fiyat": 46.68000030517578,
+    "stop_loss": 44.7683,
+    "hedef": 50.5033,
+    "zaman": "2026-12-31 15:08",
+    "karar": "GÜÇLÜ AL"
+  },
+  "TRMET.IS": {
+    "giris_fiyat": 107.0,
+    "stop_loss": 102.9545,
+    "hedef": 115.091,
+    "zaman": "2026-12-31 15:08",
+    "karar": "AL"
+  },
+  "UFUK.IS": {
+    "giris_fiyat": 87.75,
+    "stop_loss": 78.8749,
+    "hedef": 105.5002,
+    "zaman": "2026-12-31 15:08",
+    "karar": "AL"
+  },
+  "YKSLN.IS": {
+    "giris_fiyat": 1.4600000381469727,
+    "stop_loss": 1.3688,
+    "hedef": 1.6425,
+    "zaman": "2026-12-31 15:08",
+    "karar": "AL"
+  },
+  "ZOREN.IS": {
+    "giris_fiyat": 1.2699999809265137,
+    "stop_loss": 1.2014,
+    "hedef": 1.4071,
+    "zaman": "2026-12-31 15:08",
     "karar": "AL"
   }
 }
