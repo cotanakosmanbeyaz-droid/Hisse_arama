@@ -503,25 +503,11 @@
     "zaman": "2026-12-31 16:00",
     "karar": "AL"
   },
-  "EKGYO.IS": {
-    "giris_fiyat": 15.539999961853027,
-    "stop_loss": 14.9753,
-    "hedef": 16.6694,
-    "zaman": "2027-01-01 21:10",
+  "TUKAS.IS": {
+    "giris_fiyat": 1.8799999952316284,
+    "stop_loss": 1.7885,
+    "hedef": 2.0629,
+    "zaman": "2027-01-01 21:37",
     "karar": "GÜÇLÜ AL"
-  },
-  "KAYSE.IS": {
-    "giris_fiyat": 1.9600000381469727,
-    "stop_loss": 1.8504,
-    "hedef": 2.1793,
-    "zaman": "2027-01-01 21:10",
-    "karar": "AL"
-  },
-  "YKSLN.IS": {
-    "giris_fiyat": 1.4600000381469727,
-    "stop_loss": 1.3688,
-    "hedef": 1.6425,
-    "zaman": "2027-01-01 21:10",
-    "karar": "AL"
   }
 }
